@@ -2,6 +2,9 @@
 
 A Spotify Web Player Clone built using HTML and CSS.
 
+## 🚀 Live Demo
+🔗 https://pratikshamule12.github.io/Spotify-Clone/
+
 ## Features
 
 * Sidebar Navigation
